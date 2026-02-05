@@ -1,0 +1,114 @@
+<div style="display: flex; min-height: 100vh; font-family: 'Segoe UI', Tahoma, sans-serif; background-color: #0f3460;">
+
+    <style>
+        .mini-sidebar { width: 70px; background: #16213e; color: white; padding: 20px 10px; position: fixed; height: 100vh; transition: width 0.3s ease; overflow: hidden; white-space: nowrap; z-index: 1000; box-shadow: 5px 0 15px rgba(0,0,0,0.3); border-right: 1px solid rgba(255,255,255,0.1); }
+        .mini-sidebar:hover { width: 250px; }
+        .nav-link { display: flex; align-items: center; padding: 15px; text-decoration: none; color: white; border-radius: 12px; margin-bottom: 8px; transition: 0.2s; cursor: pointer; }
+        .nav-link:hover { background: rgba(233, 69, 96, 0.2); color: #e94560; }
+        .nav-label { margin-left: 20px; opacity: 0; transition: opacity 0.2s; font-weight: bold; }
+        .mini-sidebar:hover .nav-label { opacity: 1; }
+        .icon-box { font-size: 22px; min-width: 30px; text-align: center; }
+
+        .survey-container { display: flex; flex-direction: column; gap: 50px; align-items: center; margin-top: 30px; }
+        .survey-card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.2); width: 100%; max-width: 1000px; text-align: center; }
+        .survey-img { width: 100%; height: auto; border-radius: 10px; border: 1px solid #ddd; margin-top: 15px; }
+        
+        /* HOVER EFFECT FOR THE BIG LINK BOX */
+        .big-link-box:hover {
+            background: #1a1a2e !important;
+            border-color: #ff0055 !important;
+            transform: scale(1.02);
+            box-shadow: 0 0 30px rgba(255, 0, 85, 0.4) !important;
+        }
+    </style>
+
+    <div class="mini-sidebar">
+        <div style="margin-bottom: 40px; text-align: center;">
+            <span class="icon-box">🏫</span>
+            <span class="nav-label" style="color: #00f2fe;">DAV BHEL</span>
+        </div>
+        <nav>
+            <a href="#home" class="nav-link"><span class="icon-box">🏠</span><span class="nav-label">Home</span></a>
+            <a href="#intro" class="nav-link"><span class="icon-box">📄</span><span class="nav-label">Project Intro</span></a>
+            <a href="https://docs.google.com/forms/d/1OvbT4X0ej2xRkKu8N19sq-m0ww5hB3zULnSRCZR-Lz0/edit" target="_blank" class="nav-link" style="border: 1px solid rgba(0, 242, 254, 0.3);">
+                <span class="icon-box">🔗</span><span class="nav-label">FORM (External)</span>
+            </a>
+            <a href="#qr-code" class="nav-link"><span class="icon-box">📱</span><span class="nav-label">Form QR Code</span></a>
+            <a href="#survey" class="nav-link"><span class="icon-box">📊</span><span class="nav-label">Survey Data</span></a>
+            <a href="#team" class="nav-link"><span class="icon-box">👥</span><span class="nav-label">The Team</span></a>
+        </nav>
+    </div>
+
+    <div style="flex: 1; margin-left: 70px; padding: 30px;">
+
+        <div id="home" style="background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1920&q=80'); background-size: cover; padding: 60px 20px; border-radius: 30px; text-align: center; margin-bottom: 40px;">
+            <div style="background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.1); padding: 40px; border-radius: 25px; max-width: 800px; margin: 0 auto;">
+                <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                    <img src="dav logo.png" width="80" height="80">
+                    <span style="color: white; font-weight: bold; font-size: 20px;">DAV BHEL, Ranipet</span>
+                </div>
+                <img src="LOGO.jfif" width="280" style="border-radius: 20px; border: 3px solid #00f2fe; margin-bottom: 20px;">
+                <h1 style="color: white; font-size: 45px; text-transform: uppercase; text-shadow: 0 0 15px #ff0055;">Advertisement Project</h1>
+            </div>
+        </div>
+
+        <div id="intro" style="background: white; padding: 40px; border-radius: 25px; margin-bottom: 40px;">
+            <h2 style="color: #1a1a2e; border-bottom: 4px solid #ff0055; display: inline-block; margin-bottom: 20px;">Project Introduction</h2>
+            <p style="font-size: 19px; color: #333; line-height: 1.8;">
+                This project is done by <b>DAV BHEL School's students from Ranipet</b>. 
+                This is a survey project presented in <b>HTML</b><b> WITH 100+ RESPONCES</b>.
+            </p>
+        </div>
+
+        <div id="qr-code" style="background: linear-gradient(135deg, #16213e, #0f3460); padding: 50px; border-radius: 25px; margin-bottom: 40px; text-align: center; border: 1px solid #00f2fe;">
+            <h2 style="color: #00f2fe; margin-bottom: 20px;">Scan to see the Google Form</h2>
+            <div style="background: white; display: inline-block; padding: 25px; border-radius: 20px;">
+                <img src="project QR Code.jfif" width="300" height="300" style="border-radius: 10px;">
+            </div>
+        </div>
+
+        <div id="survey" style="background: #f4f6f9; padding: 50px 20px; border-radius: 25px; margin-bottom: 40px;">
+            <h2 style="color: #1a1a2e; text-align: center; font-size: 32px; margin-bottom: 40px;">📊 Survey Analytics Gallery</h2>
+            <div class="survey-container">
+                <div class="survey-card"><h3> Responses in Pie chart</h3><img src="FROM 1.png" class="survey-img"></div>
+                <div class="survey-card"><h3> Responses in Pie chart</h3><img src="FROM 3.png" class="survey-img"></div>
+                <div class="survey-card"><h3> Responses in Pie chart</h3><img src="FROM 6.png" class="survey-img"></div>
+                <div class="survey-card"><h3> Responses in Pie chart</h3><img src="FROM 9.png" class="survey-img"></div>
+                <div class="survey-card"><h3> Responses in Pie chart</h3><img src="FROM 12.png" class="survey-img"></div>
+                <div class="survey-card"><h3> Responses in Pie chart</h3><img src="FROM 15.png" class="survey-img"></div>
+            </div>
+        </div>
+
+        <div id="team" style="background: #16213e; color: white; padding: 40px; border-radius: 25px; margin-bottom: 40px;">
+            <h2 style="color: #00f2fe; border-bottom: 3px solid #ff0055; display: inline-block; margin-bottom: 25px;">The Project Team</h2>
+            <div style="display: flex; gap: 40px; font-size: 22px;">
+                <div>👤 <b>J. Akhilesh Karthick</b></div>
+                <div>👤 <b>M.Kushaal Reddy</b></div>
+            </div>
+        </div>
+
+        <a href="https://en.wikipedia.org/wiki/Advertising" 
+           target="_blank" 
+           class="big-link-box"
+           style="display: block; text-decoration: none; background: #0a192f; border: 3px solid #00f2fe; padding: 40px; border-radius: 25px; text-align: center; transition: all 0.3s ease; box-shadow: 0 10px 20px rgba(0,0,0,0.4);">
+            
+            <div style="font-size: 40px; margin-bottom: 10px;">📖</div>
+            <div style="color: #00f2fe; font-size: 32px; font-weight: bold; text-transform: uppercase; letter-spacing: 2px;">
+                About Advertisement
+            </div>
+            <div style="color: white; opacity: 0.7; font-size: 16px; margin-top: 10px;">
+                Click here to open the Wikipedia Reference PDF
+            </div>
+        </a>
+
+    </div>
+</div>
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+</script>
